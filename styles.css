@@ -1,0 +1,125 @@
+.terminee {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+#modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+#modalContenu {
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    color: #f0f0f0;
+}
+#modalContenu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+#modalContenu {
+    overflow-y: auto;
+    max-height: 80vh;
+}
+#modalContenu label {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #888;
+    margin-top: 0.5rem;
+}
+
+#modalContenu input,
+#modalContenu textarea {
+    background: #0d0d0d;
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 0.6rem 0.8rem;
+    color: #f0f0f0;
+    font-size: 0.9rem;
+    width: 100%;
+    outline: none;
+}
+
+#modalContenu textarea {
+    min-height: 80px;
+    resize: none;
+}
+
+#modalContenu input:focus,
+#modalContenu textarea:focus {
+    border-color: #00e5ff;
+}
+
+#modalNom {
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+body {
+    background: #ffffff;
+    color: #1a1a1a;
+    font-family: Arial, sans-serif; /* choisis une police simple */
+    min-height: 100vh;
+    padding: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+input {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    
+}
+input:focus {
+    border-color: #00e5ff;
+}
+button {
+    background-color: #2d6a4f;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #1b4332;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    background: #f8f8f8;
+    margin-bottom: 0.5rem;
+    padding: 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button.supprimer {
+    background-color: #d00000;
+    margin-left: 1rem;
+}
+button.terminee {
+    background-color: #06e395;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire De Tâches</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Gestionnaire-Taches</h1>
+    <p>Entrez le nom de la tâche à ajouter : </p>
+    <input type="text" id="inputTaches" placeholder="Nom de la tache">
+    <button id="btnAjouter">ajouter</button>
+    <ul id="listeTaches"></ul> 
+
+<div id="modal" style="display:none;">
+<div id="modalContenu">
+    <h2 id="modalNom"></h2>
+    
+    <label>Processus</label>
+    <textarea id="modalProcessus"></textarea>
+    
+    <label>Durée</label>
+    <input type="text" id="modalDuree">
+    
+    <label>Priorité</label>
+    <input type="text" id="modalPriorite">
+    
+    <label>Statut</label>
+    <input type="text" id="modalStatut">
+    
+    <label>Conclusion</label>
+    <textarea id="modalConclusion"></textarea>
+    
+    <button id="modalSauvegarder">Sauvegarder</button>
+    <button id="modalFermer">Fermer</button>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
